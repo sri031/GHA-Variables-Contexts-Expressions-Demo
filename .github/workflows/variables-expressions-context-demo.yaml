@@ -10,7 +10,7 @@ env:
     location: chennai            
 jobs:
     To-Print-GitHub-Details:
-        runs-on: ubuntu-latest 
+        runs-on: windows-latest 
         steps:
             - name: To print local variables 
               run: |
