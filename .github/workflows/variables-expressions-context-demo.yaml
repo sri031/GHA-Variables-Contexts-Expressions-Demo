@@ -1,0 +1,27 @@
+name: variables-demo
+on: 
+    push:
+        branches:
+            - feature 
+            - main 
+env:
+    firstname: srikumar
+    lastname: kannan 
+    location: chennai            
+jobs:
+    To-Print-GitHub-Details:
+        runs-on: ubuntu-latest 
+        steps:
+            - name: To print local variables 
+              run: |
+                echo "FirstName: $firstname"
+                echo "LastName: $lastname"
+                echo "Location: $location"
+            - name: To print the GH Default variables 
+              run: |
+                echo "This workflow is triggered by $GITHUB_EVENT_NAME event"
+                echo "This is the job ID of the current job: $GITHUB_JOB"    
+            - name: To print the context 
+              run: |
+                  echo "This job is running on ${{runner.os}} operating system"  
+            
